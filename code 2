@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Event Registration</title>
+</head>
+<body>
+
+    <h1>College Fest 2026</h1>
+
+    <p>
+        Welcome to our annual college fest!
+        Register yourself to participate in exciting events
+        and activities organized by our college.
+    </p>
+
+    <hr>
+
+    <h2>Event Registration Form</h2>
+
+    <form action="#" method="post">
+
+        <label for="name">Participant Name:</label><br>
+        <input type="text" id="name" name="name"
+               placeholder="Enter your full name" required>
+        <br><br>
+
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email"
+               placeholder="Enter your email" required>
+        <br><br>
+
+        <label for="phone">Phone Number:</label><br>
+        <input type="tel" id="phone" name="phone"
+               pattern="[0-9]{10}"
+               placeholder="Enter 10-digit number" required>
+        <br><br>
+
+        <label for="dob">Date of Birth:</label><br>
+        <input type="date" id="dob" name="dob" required>
+        <br><br>
+
+        <label for="category">Select Event Category:</label><br>
+        <select id="category" name="category" required>
+            <option value="">Choose an event</option>
+            <option value="technical">Technical</option>
+            <option value="cultural">Cultural</option>
+            <option value="sports">Sports</option>
+            <option value="arts">Arts</option>
+        </select>
+        <br><br>
+
+        <input type="checkbox" id="terms" name="terms" required>
+        <label for="terms">
+            I accept the terms and conditions.
+        </label>
+        <br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+
+    <hr>
+
+    <p>Organized by: College Event Committee</p>
+
+</body>
+</html>
