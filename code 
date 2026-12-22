@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Information - Manali</title>
+</head>
+<body>
+
+    <!-- This webpage provides information about the tourist destination Manali. -->
+
+    <h1>Welcome to Manali</h1>
+    <hr>
+
+    <h2>About Manali</h2>
+
+    <p>
+        Manali is a beautiful hill station located in Himachal Pradesh, India.
+        It is famous for its snow-covered mountains, green valleys, and
+        pleasant weather.
+    </p>
+
+    <p>
+        Manali is a popular tourist destination for nature lovers and adventure
+        seekers. Visitors can enjoy sightseeing, shopping, and various
+        outdoor activities.
+    </p>
+
+    <h2>Popular Places to Visit</h2>
+
+    <ul>
+        <li>Solang Valley</li>
+        <li>Hadimba Temple</li>
+        <li>Rohtang Pass</li>
+    </ul>
+
+    <h2>Why Visit Manali?</h2>
+
+    <p>
+        Manali offers a wonderful experience with its natural beauty.
+        <b>Adventure activities</b>, <i>beautiful landscapes</i>, and
+        <u>peaceful surroundings</u> make it a special destination.
+    </p>
+
+    <h3>Plan Your Trip!</h3>
+
+    <p>
+        Visit Manali and enjoy the beauty of nature.
+        <br>
+        Thank you for visiting this webpage!
+    </p>
+
+    <hr>
+
+    <p><small>Created for Web Development Laboratory - Unit 1</small></p>
+
+</body>
+</html>
