@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Courses</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to Our College</h1>
+        <p>Explore Our Popular Courses</p>
+    </header>
+
+    <main class="course-container">
+
+        <section class="course">
+            <h2>Computer Science</h2>
+            <p>
+                Computer Science focuses on programming,
+                software development, algorithms, and
+                computer technologies.
+            </p>
+            <a href="#">Learn More</a>
+        </section>
+
+        <section class="course">
+            <h2>Artificial Intelligence</h2>
+            <p>
+                Artificial Intelligence focuses on machine
+                learning, data science, robotics, and
+                intelligent systems.
+            </p>
+            <a href="#">Learn More</a>
+        </section>
+
+        <section class="course">
+            <h2>Information Technology</h2>
+            <p>
+                Information Technology covers networking,
+                databases, web development, and
+                information systems.
+            </p>
+            <a href="#">Learn More</a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Our College. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
